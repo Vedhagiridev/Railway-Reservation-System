@@ -98,7 +98,7 @@ Demonstrate the logic of an algorithm.
 
 Describe the steps performed in a UML use case.
 
-![Uploading image.png…]()
+<img width="1271" height="905" alt="image" src="https://github.com/user-attachments/assets/e64f7038-9246-4576-a6ae-92ed0aedc35f" />
 
 
 
